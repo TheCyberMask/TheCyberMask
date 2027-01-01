@@ -103,8 +103,8 @@ Linux | Windows
 
 ## 🤝 Connect With Me
 
-- LinkedIn: linkedin.com/in/gokulkrishnakrishna
-- GitHub: github.com/TheCyberMask
+- [LinkedIn](https://www.linkedin.com/in/gokulkrishnakrishna/)
+- [GitHub](https://github.com/TheCyberMask)
 
 ---
 
