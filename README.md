@@ -119,10 +119,10 @@ Linux | Windows
 
 <br>
 
+<h2>🔐 Security Operations (SOC) Tools</h2>
+
 <div style="border: 2px solid #22F700; border-radius: 10px; padding: 20px; margin-bottom: 20px;">
-  <div align="left" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
-      <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burp-suite&color=000000" alt="Burp Suite" />
-      <img src="https://img.shields.io/badge/Metasploit-008C8C?style=for-the-badge&logo=metasploit&color=000000" alt="Metasploit" />
+  <div align="left" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;"> 
       <img src="https://img.shields.io/badge/Wireshark-009639?style=for-the-badge&logo=wireshark&color=000000" alt="Wireshark" />
       <img src="https://img.shields.io/badge/Splunk-FF9900?style=for-the-badge&logo=splunk&color=000000" alt="Splunk" />
 <img src="https://img.shields.io/badge/ELK_Stack-005571?style=for-the-badge&logo=elasticsearch&color=000000" alt="ELK Stack" />
@@ -139,6 +139,43 @@ Linux | Windows
 <img src="https://img.shields.io/badge/Splunk_SOAR-4A20E6?style=for-the-badge&logo=splunk&color=000000" alt="Splunk SOAR" />
 
 
+<h2>🔐 Penetration Testing & VAPT Tools</h2>
+
+<div align="left">
+
+<img src="https://img.shields.io/badge/Burp_Suite-000000?style=for-the-badge&logo=burpsuite&logoColor=FF6633" alt="Burp Suite" />
+
+<img src="https://img.shields.io/badge/Metasploit-000000?style=for-the-badge&logo=metasploit&logoColor=0088CC" alt="Metasploit" />
+
+<img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logoColor=white" alt="Nmap" />
+
+<img src="https://img.shields.io/badge/Gobuster-000000?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Gobuster" />
+
+<img src="https://img.shields.io/badge/FFUF-000000?style=for-the-badge&logoColor=white" alt="FFUF" />
+
+<img src="https://img.shields.io/badge/SQLmap-000000?style=for-the-badge&logoColor=white" alt="SQLmap" />
+
+<img src="https://img.shields.io/badge/WPScan-000000?style=for-the-badge&logo=wordpress&logoColor=21759B" alt="WPScan" />
+
+<img src="https://img.shields.io/badge/Nikto-000000?style=for-the-badge&logoColor=white" alt="Nikto" />
+
+<img src="https://img.shields.io/badge/Nuclei-000000?style=for-the-badge&logoColor=white" alt="Nuclei" />
+
+<img src="https://img.shields.io/badge/Subfinder-000000?style=for-the-badge&logoColor=white" alt="Subfinder" />
+
+<img src="https://img.shields.io/badge/HTTPX-000000?style=for-the-badge&logoColor=white" alt="HTTPX" />
+
+<img src="https://img.shields.io/badge/OWASP_ZAP-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP ZAP" />
+
+<img src="https://img.shields.io/badge/Nessus-000000?style=for-the-badge&logoColor=white" alt="Nessus" />
+
+<img src="https://img.shields.io/badge/Postman-000000?style=for-the-badge&logo=postman&logoColor=FF6C37" alt="Postman" />
+
+<img src="https://img.shields.io/badge/Wireshark-000000?style=for-the-badge&logo=wireshark&logoColor=1679A7" alt="Wireshark" />
+
+<img src="https://img.shields.io/badge/Kali_Linux-000000?style=for-the-badge&logo=kalilinux&logoColor=557C94" alt="Kali Linux" />
+
+</div>
 
 
       
