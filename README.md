@@ -7,7 +7,7 @@ I'm **[`Gokul Krishna K`](https://www.linkedin.com/in/gokulkrishnakrishna)**, a 
 <details>
   <summary>More about me</summary>
 
-# Hi there, I'm Gokul Krishna K 👋
+# Hi there, I'm **[`Gokul Krishna K`](https://www.linkedin.com/in/gokulkrishnakrishna)** 👋
 
 ### Cybersecurity Analyst | SOC Analyst | Penetration Tester | VAPT
 
