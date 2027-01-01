@@ -7,12 +7,115 @@ I'm **[`Gokul Krishna K`](https://www.linkedin.com/in/gokulkrishnakrishna)**, a 
 <details>
   <summary>More about me</summary>
 
-- **Name**: Gokul Krishna K 
-- **From**: India
-- **SOC Analyst** | **Security Researcher** | **Penetration Tester** | Incident Responder | Threat Hunter
-- I have Hands on experience in SOC, vulnerability assessment, penetration testing, and social engineering.
-- Continuously improving my knowledge of **SOC Section** and **Cybersecurity Skills**.
-- I’m currently learning and exploring **SOC Tools**, **advanced hacking techniques**, **networking**, and **cybersecurity certifications**.
+# Hi there, I'm Gokul Krishna K 👋
+
+### Cybersecurity Analyst | SOC Analyst | Penetration Tester | VAPT
+
+Passionate cybersecurity professional with hands-on experience in both offensive and defensive security through practical labs, security assessments, and independent projects.
+
+Focused on identifying security vulnerabilities, assessing security risks, detecting cyber threats, investigating security incidents, and improving organizational security posture.
+
+## 👨‍💻 About Me
+
+- 📍 Based in Kerala, India.
+- 🏆 Ranked in the Top 1% globally on TryHackMe.
+- 🎓 Certified IT Infrastructure and Cyber SOC Analyst (CICSA).
+- 🛡️ Interested in Security Operations, Penetration Testing, and Vulnerability Assessment.
+- 🔍 Hands-on experience in cybersecurity labs, security investigations, and penetration testing.
+- 📚 Continuously developing my skills in Web Application Security, API Security, Threat Hunting, and Incident Response.
+
+## 🔐 Offensive Security & VAPT
+
+- Web Application Penetration Testing
+- Network Penetration Testing
+- Vulnerability Assessment
+- Black-Box Security Testing
+- OWASP Top 10
+- Reconnaissance and Enumeration
+- Vulnerability Analysis and Validation
+- Security Assessment and Reporting
+- Remediation Recommendations
+
+## 🛡️ Defensive Security & SOC
+
+- SIEM Monitoring and Log Correlation
+- Security Alert Triage and Investigation
+- Threat Detection and Threat Hunting
+- Incident Response and Escalation
+- IOC Analysis and Threat Intelligence
+- Endpoint Security Monitoring
+- Malware Analysis Fundamentals
+- Phishing Detection and Analysis
+- Security Incident Reporting
+
+## 🛠️ Tools & Technologies
+
+**Penetration Testing & Vulnerability Assessment**
+
+Burp Suite | Nmap | Gobuster | WPScan | Kali Linux
+
+**SIEM & Security Monitoring**
+
+Splunk | Wazuh | Microsoft Sentinel | IBM QRadar | ELK Stack | Graylog
+
+**Threat Hunting & Endpoint Security**
+
+Velociraptor | CrowdStrike Falcon | Sysmon | VirusTotal | MISP
+
+**Network Security & Traffic Analysis**
+
+Wireshark | Snort | TCP/IP | DNS | HTTP/HTTPS | IDS/IPS | Firewalls
+
+**Security Frameworks**
+
+OWASP Top 10 | MITRE ATT&CK | NIST | Cyber Kill Chain | ISO 27001
+
+**Operating Systems**
+
+Linux | Windows
+
+## 📂 Featured Cybersecurity Projects
+
+### Offensive Security Projects
+
+- **Deathnote – Black-Box Penetration Testing:** Security assessment of a controlled lab environment, including vulnerability identification, analysis, documentation, and remediation recommendations.
+
+### Defensive Security Projects
+
+- **Splunk Web Traffic Analysis Dashboard:** Web traffic monitoring and security log visualization.
+- **SSH Log Analysis Using Splunk:** Detection and investigation of suspicious SSH authentication activity.
+- **Threat Hunting and Forensics Using Velociraptor:** Endpoint monitoring, threat hunting, and forensic investigation.
+- **Centralized Log Management Using Graylog:** Home lab for centralized log collection and security monitoring.
+- **Linux File Integrity Monitoring Using Wazuh:** Detection of unauthorized file modifications and security alert generation.
+
+## 🎓 Certifications
+
+- Certified IT Infrastructure and Cyber SOC Analyst (CICSA) – Red Team Hackers Academy
+- Google Cybersecurity – Google
+
+## 🏆 Hands-On Learning Platforms
+
+- TryHackMe – Top 1% Globally
+- LetsDefend
+- Blue Team Labs Online (BTLO)
+
+## 🎯 Current Focus
+
+- Advanced Web Application Security
+- API Security Testing
+- Vulnerability Assessment and Penetration Testing (VAPT)
+- Security Assessment and Professional Reporting
+- Threat Hunting and Detection
+- Security Operations and Incident Response
+
+## 🤝 Connect With Me
+
+- LinkedIn: linkedin.com/in/gokulkrishnakrishna
+- GitHub: github.com/TheCyberMask
+
+---
+
+**Continuously learning, researching, and building practical cybersecurity skills across offensive and defensive security.**
 
 </details>
 <br>
