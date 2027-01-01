@@ -1,6 +1,6 @@
 # Hi there, I'm **[`Gokul Krishna K`](https://www.linkedin.com/in/gokulkrishnakrishna)** 👋
 
-### Cybersecurity Analyst | SOC Analyst | Penetration Tester | VAPT
+### Cybersecurity Analyst | Security Operations (SOC) | Penetration Testing (VAPT)
 
 Passionate cybersecurity professional with hands-on experience in both offensive and defensive security through practical labs, security assessments, and independent projects.
 
