@@ -105,7 +105,7 @@ Linux | Windows
 
 - [LinkedIn](https://www.linkedin.com/in/gokulkrishnakrishna/)
 - [GitHub](https://github.com/TheCyberMask)
-
+- [Tryhackme](https://tryhackme.com/p/TheCyberMask)
 ---
 
 **Continuously learning, researching, and building practical cybersecurity skills across offensive and defensive security.**
