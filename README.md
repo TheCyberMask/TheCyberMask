@@ -1,12 +1,3 @@
-## Hi there 👋
-
-I'm **[`Gokul Krishna K`](https://www.linkedin.com/in/gokulkrishnakrishna)**, a Certified SOC Analyst, Pentester, Incident Responder, Security Researcher. With Hands on experience in cybersecurity tools.
-
-<a href="https://www.linkedin.com/in/gokulkrishnakrishna"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-
-<details>
-  <summary>More about me</summary>
-
 # Hi there, I'm **[`Gokul Krishna K`](https://www.linkedin.com/in/gokulkrishnakrishna)** 👋
 
 ### Cybersecurity Analyst | SOC Analyst | Penetration Tester | VAPT
@@ -14,6 +5,8 @@ I'm **[`Gokul Krishna K`](https://www.linkedin.com/in/gokulkrishnakrishna)**, a 
 Passionate cybersecurity professional with hands-on experience in both offensive and defensive security through practical labs, security assessments, and independent projects.
 
 Focused on identifying security vulnerabilities, assessing security risks, detecting cyber threats, investigating security incidents, and improving organizational security posture.
+
+<a href="https://www.linkedin.com/in/gokulkrishnakrishna"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 ## 👨‍💻 About Me
 
